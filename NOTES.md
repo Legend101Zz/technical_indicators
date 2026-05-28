@@ -6,3 +6,6 @@
 
 ### 2026-05-19
 - Harden the error message so the two paths can no longer disagree.
+
+### 2026-05-28
+- Instrument the log line so the cost is paid once instead of once per page.
