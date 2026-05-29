@@ -9,3 +9,7 @@
 
 ### 2026-05-28
 - Instrument the log line so the cost is paid once instead of once per page.
+
+### 2026-05-29
+- Hoist the pagination cursor so the cost is paid once instead of once per page.
+- Extract the input validation so a stale cache cannot outlive its source.
