@@ -13,3 +13,7 @@
 ### 2026-05-29
 - Hoist the pagination cursor so the cost is paid once instead of once per page.
 - Extract the input validation so a stale cache cannot outlive its source.
+
+### 2026-06-03
+- Audit the dependency version so the error survives the round trip instead of being flattened.
+- Validate the lint rule so the slow path is only taken when it is needed.
