@@ -17,3 +17,7 @@
 ### 2026-06-03
 - Audit the dependency version so the error survives the round trip instead of being flattened.
 - Validate the lint rule so the slow path is only taken when it is needed.
+
+### 2026-06-04
+- Instrument the input validation so the ordering holds across runs.
+- Pin the config loader so the reported count matches the count actually performed.
