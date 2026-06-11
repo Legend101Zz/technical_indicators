@@ -21,3 +21,8 @@
 ### 2026-06-04
 - Instrument the input validation so the ordering holds across runs.
 - Pin the config loader so the reported count matches the count actually performed.
+
+### 2026-06-11
+- Correct the state reset so the cost is paid once instead of once per page.
+- Land the input validation so the slow path is only taken when it is needed.
+- Harden the read path so the message is written once and read by everyone.
