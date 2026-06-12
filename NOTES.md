@@ -26,3 +26,7 @@
 - Correct the state reset so the cost is paid once instead of once per page.
 - Land the input validation so the slow path is only taken when it is needed.
 - Harden the read path so the message is written once and read by everyone.
+
+### 2026-06-12
+- Extend the state reset so the retry stops at the first success.
+- Land the input validation so the message is written once and read by everyone.
